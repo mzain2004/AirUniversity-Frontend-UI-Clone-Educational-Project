@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Air University campus life through our gallery">
+    <title>Gallery - Air University</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/gallery.css">
+    <link rel="stylesheet" href="../assets/css/home.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <input type="checkbox" id="check">
+    <nav class="navbar" style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(44, 62, 80, 0.95); padding: 20px 80px;">
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i>
+            <h2>AIR UNIVERSITY</h2>
+        </div>
+        <div class="menu">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+        <label for="check" class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </nav>
+    
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="gallery-container">
+            <div class="gallery-header">
+                <h1>Photo Gallery</h1>
+                <p>Explore life at Air University through our vibrant campus moments</p>
+            </div>
+            
+            <!-- Gallery Filters -->
+            <div class="gallery-filters">
+                <button class="gallery-filter-btn active" data-category="all">All Photos</button>
+                <button class="gallery-filter-btn" data-category="campus">Campus</button>
+                <button class="gallery-filter-btn" data-category="events">Events</button>
+                <button class="gallery-filter-btn" data-category="facilities">Facilities</button>
+                <button class="gallery-filter-btn" data-category="students">Student Life</button>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="campus">
+                    <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=500" alt="Main Campus Building">
+                    <div class="gallery-overlay">
+                        <h3>Main Campus</h3>
+                        <p>Our beautiful main campus building</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="facilities">
+                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=500" alt="Library">
+                    <div class="gallery-overlay">
+                        <h3>University Library</h3>
+                        <p>State-of-the-art library with vast resources</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=500" alt="Convocation">
+                    <div class="gallery-overlay">
+                        <h3>Convocation Ceremony</h3>
+                        <p>Celebrating our graduates' achievements</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="facilities">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=500" alt="Computer Lab">
+                    <div class="gallery-overlay">
+                        <h3>Computer Labs</h3>
+                        <p>Modern computing facilities</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="students">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=500" alt="Students">
+                    <div class="gallery-overlay">
+                        <h3>Campus Life</h3>
+                        <p>Students enjoying university life</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="campus">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=500" alt="Campus Ground">
+                    <div class="gallery-overlay">
+                        <h3>Sports Complex</h3>
+                        <p>World-class sports facilities</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500" alt="Cultural Event">
+                    <div class="gallery-overlay">
+                        <h3>Cultural Festival</h3>
+                        <p>Annual cultural celebration</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="facilities">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=500" alt="Auditorium">
+                    <div class="gallery-overlay">
+                        <h3>Main Auditorium</h3>
+                        <p>Venue for major events and seminars</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="students">
+                    <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=500" alt="Group Study">
+                    <div class="gallery-overlay">
+                        <h3>Study Groups</h3>
+                        <p>Collaborative learning environment</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="campus">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=500" alt="Campus Green">
+                    <div class="gallery-overlay">
+                        <h3>Green Spaces</h3>
+                        <p>Beautiful landscaped grounds</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="facilities">
+                    <img src="https://images.unsplash.com/photo-1576267423048-15c0040fec78?w=500" alt="Laboratory">
+                    <div class="gallery-overlay">
+                        <h3>Research Labs</h3>
+                        <p>Advanced research facilities</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="events">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=500" alt="Seminar">
+                    <div class="gallery-overlay">
+                        <h3>Guest Lectures</h3>
+                        <p>Learning from industry experts</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <span class="lightbox-nav lightbox-prev" id="lightboxPrev">&#10094;</span>
+        <span class="lightbox-nav lightbox-next" id="lightboxNext">&#10095;</span>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer style="background: #2c3e50; color: white; padding: 40px 0; text-align: center;">
+        <div class="container">
+            <p>&copy; 2025 Air University. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/gallery.js"></script>
+</body>
+</html>
