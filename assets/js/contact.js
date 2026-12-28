@@ -8,6 +8,14 @@ document.addEventListener('DOMContentLoaded', function() {
     if (contactForm) {
         contactForm.addEventListener('submit', function(e) {
             e.preventDefault();
+
+            // Check every field, not only the ones already visited
+            const fields = Array.from(contactForm.querySelectorAll('input, textarea, select'));
+            const invalid = fields.filter(field => !validateField(field));
+            if (invalid.length > 0) {
+                invalid[0].focus();
+                return;
+            }
             
             // Show success message
             successMessage.classList.add('show');
