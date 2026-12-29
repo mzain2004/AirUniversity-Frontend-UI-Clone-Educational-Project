@@ -1,401 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore diverse academic programs at Air University">
-    <title>Programs - Air University</title>
-    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="../assets/css/main.css">
-    <link rel="stylesheet" href="../assets/css/programs.css">
-    <link rel="stylesheet" href="../assets/css/home.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eight undergraduate degrees in computing, engineering and business. An unofficial student design project.">
+  <meta name="theme-color" content="#14234a">
+  <title>Programs | Air University</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/programs.js" defer></script>
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <input type="checkbox" id="check">
-    <nav class="navbar" style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(44, 62, 80, 0.95); padding: 20px 80px;">
-        <div class="logo">
-            <i class="fas fa-graduation-cap"></i>
-            <h2>AIR UNIVERSITY</h2>
-        </div>
-        <div class="menu">
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="programs.html" class="active">Programs</a></li>
-                <li><a href="admissions.html">Admissions</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-        </div>
-        <label for="check" class="menu-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
-        </label>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="unofficial">A student design project. For the real university, go to <a href="https://www.au.edu.pk/">au.edu.pk</a>.</p>
+  <header class="site-header">
+    <a class="logo" href="../index.html">Air University</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html" aria-current="page">Programs</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
     </nav>
-    
-    <!-- Programs Section -->
-    <section class="programs-section">
-        <div class="programs-container">
-            <!-- Header -->
-            <div class="programs-header">
-                <h1>Our Programs</h1>
-                <p>Discover world-class education across diverse fields of study</p>
-            </div>
-            
-            <!-- Search Box -->
-            <div class="search-box">
-                <input type="text" id="searchInput" placeholder="Search programs...">
-                <i class="fas fa-search"></i>
-            </div>
-            
-            <!-- Filter Buttons -->
-            <div class="program-filters">
-                <button class="filter-btn active" data-filter="all">All Programs</button>
-                <button class="filter-btn" data-filter="engineering">Engineering</button>
-                <button class="filter-btn" data-filter="computing">Computing</button>
-                <button class="filter-btn" data-filter="business">Business</button>
-            </div>
-            
-            <!-- Programs Grid -->
-            <div class="programs-grid">
-                <!-- Data Science -->
-                <div class="program-card" data-category="computing">
-                    <div class="program-image">
-                        <img src="../data_science.jpg" alt="Data Science" onerror="this.src='https://via.placeholder.com/400x250?text=Data+Science'">
-                        <span class="program-badge">Undergraduate</span>
-                    </div>
-                    <div class="program-content">
-                        <h2>Data Science</h2>
-                        <div class="program-meta">
-                            <div class="meta-item">
-                                <i class="fas fa-clock"></i>
-                                <span>4 Years</span>
-                            </div>
-                            <div class="meta-item">
-                                <i class="fas fa-book"></i>
-                                <span>8 Semesters</span>
-                            </div>
-                        </div>
-                        <p>
-                            Master the art of extracting insights from data. Learn statistical analysis, 
-                            machine learning, data visualization, and big data technologies.
-                        </p>
-                        <div class="program-instructor">
-                            <i class="fas fa-user-tie"></i>
-                            <div class="instructor-info">
-                                <h4>Program Coordinator</h4>
-                                <p>Dr. Abu Baker Sadiq</p>
-                            </div>
-                        </div>
-                        <div class="program-footer">
-                            <a href="https://portals.au.edu.pk/admissions/" class="apply-btn" target="_blank">
-                                Apply Now <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Software Engineering -->
-                <div class="program-card" data-category="computing">
-                    <div class="program-image">
-                        <img src="../software_engneering.jpg" alt="Software Engineering" onerror="this.src='https://via.placeholder.com/400x250?text=Software+Engineering'">
-                        <span class="program-badge">Undergraduate</span>
-                    </div>
-                    <div class="program-content">
-                        <h2>Software Engineering</h2>
-                        <div class="program-meta">
-                            <div class="meta-item">
-                                <i class="fas fa-clock"></i>
-                                <span>4 Years</span>
-                            </div>
-                            <div class="meta-item">
-                                <i class="fas fa-book"></i>
-                                <span>8 Semesters</span>
-                            </div>
-                        </div>
-                        <p>
-                            Design, develop, and maintain software systems. Learn modern development 
-                            methodologies, programming paradigms, and software architecture.
-                        </p>
-                        <div class="program-instructor">
-                            <i class="fas fa-user-tie"></i>
-                            <div class="instructor-info">
-                                <h4>Program Coordinator</h4>
-                                <p>Dr. Wasim Wahid</p>
-                            </div>
-                        </div>
-                        <div class="program-footer">
-                            <a href="https://portals.au.edu.pk/admissions/" class="apply-btn" target="_blank">
-                                Apply Now <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Computer Science -->
-                <div class="program-card" data-category="computing">
-                    <div class="program-image">
-                        <img src="../cs.jpg" alt="Computer Science" onerror="this.src='https://via.placeholder.com/400x250?text=Computer+Science'">
-                        <span class="program-badge">Undergraduate</span>
-                    </div>
-                    <div class="program-content">
-                        <h2>Computer Science</h2>
-                        <div class="program-meta">
-                            <div class="meta-item">
-                                <i class="fas fa-clock"></i>
-                                <span>4 Years</span>
-                            </div>
-                            <div class="meta-item">
-                                <i class="fas fa-book"></i>
-                                <span>8 Semesters</span>
-                            </div>
-                        </div>
-                        <p>
-                            Explore the theoretical foundations and practical applications of computing. 
-                            Study algorithms, programming, databases, and artificial intelligence.
-                        </p>
-                        <div class="program-instructor">
-                            <i class="fas fa-user-tie"></i>
-                            <div class="instructor-info">
-                                <h4>Program Coordinator</h4>
-                                <p>Dr. Usman Ahmad</p>
-                            </div>
-                        </div>
-                        <div class="program-footer">
-                            <a href="https://portals.au.edu.pk/admissions/" class="apply-btn" target="_blank">
-                                Apply Now <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Electrical Engineering -->
-                <div class="program-card" data-category="engineering">
-                    <div class="program-image">
-                        <img src="../electrical.jpg" alt="Electrical Engineering" onerror="this.src='https://via.placeholder.com/400x250?text=Electrical+Engineering'">
-                        <span class="program-badge">Undergraduate</span>
-                    </div>
-                    <div class="program-content">
-                        <h2>Electrical Engineering</h2>
-                        <div class="program-meta">
-                            <div class="meta-item">
-                                <i class="fas fa-clock"></i>
-                                <span>4 Years</span>
-                            </div>
-                            <div class="meta-item">
-                                <i class="fas fa-book"></i>
-                                <span>8 Semesters</span>
-                            </div>
-                        </div>
-                        <p>
-                            Master electrical systems, electronics, power generation, and control systems. 
-                            Engage in practical labs and real-world projects.
-                        </p>
-                        <div class="program-instructor">
-                            <i class="fas fa-user-tie"></i>
-                            <div class="instructor-info">
-                                <h4>Program Coordinator</h4>
-                                <p>Engr. Zaid Sabih</p>
-                            </div>
-                        </div>
-                        <div class="program-footer">
-                            <a href="https://portals.au.edu.pk/admissions/" class="apply-btn" target="_blank">
-                                Apply Now <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- BBA -->
-                <div class="program-card" data-category="business">
-                    <div class="program-image">
-                        <img src="../bba.jpg" alt="BBA" onerror="this.src='https://via.placeholder.com/400x250?text=BBA'">
-                        <span class="program-badge">Undergraduate</span>
-                    </div>
-                    <div class="program-content">
-                        <h2>Business Administration (BBA)</h2>
-                        <div class="program-meta">
-                            <div class="meta-item">
-                                <i class="fas fa-clock"></i>
-                                <span>4 Years</span>
-                            </div>
-                            <div class="meta-item">
-                                <i class="fas fa-book"></i>
-                                <span>8 Semesters</span>
-                            </div>
-                        </div>
-                        <p>
-                            Develop business acumen and leadership skills. Study management, marketing, 
-                            finance, and entrepreneurship with industry exposure.
-                        </p>
-                        <div class="program-instructor">
-                            <i class="fas fa-user-tie"></i>
-                            <div class="instructor-info">
-                                <h4>Program Coordinator</h4>
-                                <p>Dr. Rustam Ali</p>
-                            </div>
-                        </div>
-                        <div class="program-footer">
-                            <a href="https://portals.au.edu.pk/admissions/" class="apply-btn" target="_blank">
-                                Apply Now <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Civil Engineering -->
-                <div class="program-card" data-category="engineering">
-                    <div class="program-image">
-                        <img src="../civil.jpg" alt="Civil Engineering" onerror="this.src='https://via.placeholder.com/400x250?text=Civil+Engineering'">
-                        <span class="program-badge">Undergraduate</span>
-                    </div>
-                    <div class="program-content">
-                        <h2>Civil Engineering</h2>
-                        <div class="program-meta">
-                            <div class="meta-item">
-                                <i class="fas fa-clock"></i>
-                                <span>4 Years</span>
-                            </div>
-                            <div class="meta-item">
-                                <i class="fas fa-book"></i>
-                                <span>8 Semesters</span>
-                            </div>
-                        </div>
-                        <p>
-                            Design and build infrastructure projects. Study structural engineering, 
-                            transportation, environmental engineering, and construction management.
-                        </p>
-                        <div class="program-instructor">
-                            <i class="fas fa-user-tie"></i>
-                            <div class="instructor-info">
-                                <h4>Program Coordinator</h4>
-                                <p>Engr. M. Waleed</p>
-                            </div>
-                        </div>
-                        <div class="program-footer">
-                            <a href="https://portals.au.edu.pk/admissions/" class="apply-btn" target="_blank">
-                                Apply Now <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Artificial Intelligence -->
-                <div class="program-card" data-category="computing">
-                    <div class="program-image">
-                        <img src="../Ai.cms" alt="Artificial Intelligence" onerror="this.src='https://via.placeholder.com/400x250?text=Artificial+Intelligence'">
-                        <span class="program-badge">Undergraduate</span>
-                    </div>
-                    <div class="program-content">
-                        <h2>Artificial Intelligence</h2>
-                        <div class="program-meta">
-                            <div class="meta-item">
-                                <i class="fas fa-clock"></i>
-                                <span>4 Years</span>
-                            </div>
-                            <div class="meta-item">
-                                <i class="fas fa-book"></i>
-                                <span>8 Semesters</span>
-                            </div>
-                        </div>
-                        <p>
-                            Dive into AI, machine learning, neural networks, and robotics. Build 
-                            intelligent systems that can learn and adapt.
-                        </p>
-                        <div class="program-instructor">
-                            <i class="fas fa-user-tie"></i>
-                            <div class="instructor-info">
-                                <h4>Program Coordinator</h4>
-                                <p>Dr. Julian Melanson</p>
-                            </div>
-                        </div>
-                        <div class="program-footer">
-                            <a href="https://portals.au.edu.pk/admissions/" class="apply-btn" target="_blank">
-                                Apply Now <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Machine Learning -->
-                <div class="program-card" data-category="computing">
-                    <div class="program-image">
-                        <img src="../Machine.jpeg" alt="Machine Learning" onerror="this.src='https://via.placeholder.com/400x250?text=Machine+Learning'">
-                        <span class="program-badge">Undergraduate</span>
-                    </div>
-                    <div class="program-content">
-                        <h2>Machine Learning</h2>
-                        <div class="program-meta">
-                            <div class="meta-item">
-                                <i class="fas fa-clock"></i>
-                                <span>4 Years</span>
-                            </div>
-                            <div class="meta-item">
-                                <i class="fas fa-book"></i>
-                                <span>8 Semesters</span>
-                            </div>
-                        </div>
-                        <p>
-                            Specialize in machine learning algorithms, deep learning, and predictive 
-                            modeling. Create intelligent applications that learn from data.
-                        </p>
-                        <div class="program-instructor">
-                            <i class="fas fa-user-tie"></i>
-                            <div class="instructor-info">
-                                <h4>Program Coordinator</h4>
-                                <p>Prof. Kirill Eremenko</p>
-                            </div>
-                        </div>
-                        <div class="program-footer">
-                            <a href="https://portals.au.edu.pk/admissions/" class="apply-btn" target="_blank">
-                                Apply Now <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Statistics Section -->
-            <div class="programs-stats">
-                <div class="stat-item">
-                    <i class="fas fa-book-open"></i>
-                    <h3>50+</h3>
-                    <p>Programs Offered</p>
-                </div>
-                <div class="stat-item">
-                    <i class="fas fa-users"></i>
-                    <h3>15,000+</h3>
-                    <p>Active Students</p>
-                </div>
-                <div class="stat-item">
-                    <i class="fas fa-graduation-cap"></i>
-                    <h3>98%</h3>
-                    <p>Graduation Rate</p>
-                </div>
-                <div class="stat-item">
-                    <i class="fas fa-briefcase"></i>
-                    <h3>95%</h3>
-                    <p>Employment Rate</p>
-                </div>
-            </div>
-        </div>
+  </header>
+
+  <main id="main">
+    <header class="page-title"><h1>Eight undergraduate degrees</h1></header>
+    <section class="wrap">
+      <form id="finder" class="finder" role="search" hidden>
+        <fieldset class="choices">
+          <legend class="visually-hidden">Field</legend>
+          <label><input type="radio" name="field" value="all" checked><span>All fields</span></label>
+          <label><input type="radio" name="field" value="computing"><span>Computing</span></label>
+          <label><input type="radio" name="field" value="engineering"><span>Engineering</span></label>
+          <label><input type="radio" name="field" value="business"><span>Business</span></label>
+        </fieldset>
+        <input type="search" name="words" placeholder="Search, for example “robotics”" aria-label="Search the programs">
+      </form>
+      <p id="found" class="visually-hidden" role="status"></p>
+      <ul id="programs" class="programs">
+        <li data-field="computing">
+          <h2>Computer science</h2>
+          <p>The theory of computing and its uses: algorithms, programming, databases and artificial intelligence.</p>
+          <p class="facts">Computing<br>4 years, 8 semesters</p>
+        </li>
+        <li data-field="computing">
+          <h2>Software engineering</h2>
+          <p>How to design, build and look after software: modern methods, programming paradigms and architecture.</p>
+          <p class="facts">Computing<br>4 years, 8 semesters</p>
+        </li>
+        <li data-field="computing">
+          <h2>Data science</h2>
+          <p>Finding meaning in data with statistics, machine learning, visualisation and big-data tools.</p>
+          <p class="facts">Computing<br>4 years, 8 semesters</p>
+        </li>
+        <li data-field="computing">
+          <h2>Artificial intelligence</h2>
+          <p>Machine learning, neural networks and robotics, for systems that learn and adapt.</p>
+          <p class="facts">Computing<br>4 years, 8 semesters</p>
+        </li>
+        <li data-field="computing">
+          <h2>Machine learning</h2>
+          <p>Learning algorithms, deep learning and predictive models, in depth.</p>
+          <p class="facts">Computing<br>4 years, 8 semesters</p>
+        </li>
+        <li data-field="engineering">
+          <h2>Electrical engineering</h2>
+          <p>Electronics, power generation and control systems, with lab work throughout.</p>
+          <p class="facts">Engineering<br>4 years, 8 semesters</p>
+        </li>
+        <li data-field="engineering">
+          <h2>Civil engineering</h2>
+          <p>Structures, transport, the environment and construction management.</p>
+          <p class="facts">Engineering<br>4 years, 8 semesters</p>
+        </li>
+        <li data-field="business">
+          <h2>Business administration (BBA)</h2>
+          <p>Management, marketing, finance and entrepreneurship, with time in industry.</p>
+          <p class="facts">Business<br>4 years, 8 semesters</p>
+        </li>
+      </ul>
+      <p id="none" class="lead" hidden>No program matches that. Try another word, or show all fields.</p>
+      <p class="actions"><a class="button" href="admissions.html">How to apply</a></p>
     </section>
-    
-    <!-- Footer -->
-    <footer style="background: #2c3e50; color: white; padding: 40px 0; text-align: center;">
-        <div class="container">
-            <p>&copy; 2025 Air University. All rights reserved.</p>
-        </div>
-    </footer>
-    
-    <script src="../assets/js/main.js"></script>
-    <script src="../assets/js/programs.js"></script>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Air University</strong><br>PAF Complex, E-9, Islamabad</p>
+    <p><a href="tel:+92519262257">+92 51 9262257</a><br><a href="mailto:info@au.edu.pk">info@au.edu.pk</a></p>
+    <p>An unofficial student project, made to practise web design. Check every detail with the university.</p>
+  </footer>
 </body>
 </html>

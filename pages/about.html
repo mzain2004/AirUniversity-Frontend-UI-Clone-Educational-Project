@@ -1,155 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn about Air University's vision, mission, and commitment to excellence">
-    <title>About Us - Air University</title>
-    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="../assets/css/main.css">
-    <link rel="stylesheet" href="../assets/css/about.css">
-    <link rel="stylesheet" href="../assets/css/home.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The vision, mission and values of Air University. An unofficial student design project.">
+  <meta name="theme-color" content="#14234a">
+  <title>About | Air University</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/site.js" defer></script>
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <input type="checkbox" id="check">
-    <nav class="navbar" style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(44, 62, 80, 0.95); padding: 20px 80px;">
-        <div class="logo">
-            <i class="fas fa-graduation-cap"></i>
-            <h2>AIR UNIVERSITY</h2>
-        </div>
-        <div class="menu">
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html" class="active">About Us</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="admissions.html">Admissions</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-        </div>
-        <label for="check" class="menu-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
-        </label>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="unofficial">A student design project. For the real university, go to <a href="https://www.au.edu.pk/">au.edu.pk</a>.</p>
+  <header class="site-header">
+    <a class="logo" href="../index.html">Air University</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+        <ul>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
     </nav>
-    
-    <!-- About Section -->
-    <section class="about-section">
-        <div class="about-container">
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="../vision.jpg" alt="Air University Campus" onerror="this.src='https://via.placeholder.com/600x400?text=Air+University'">
-                </div>
-                <div class="about-text">
-                    <h1>About Air University</h1>
-                    <h2>Our Vision</h2>
-                    <p>
-                        Air University aspires to be among the leading national universities, 
-                        excelling in teaching, learning, research, innovation, and public service. 
-                        We are committed to nurturing future leaders who will shape the world.
-                    </p>
-                    <h2>Our Mission</h2>
-                    <p>
-                        To provide quality education, foster research excellence, and develop 
-                        innovative solutions that contribute to society's advancement and 
-                        national development.
-                    </p>
-                    
-                    <!-- Statistics -->
-                    <div class="about-stats">
-                        <div class="stat-box">
-                            <h3>15,000+</h3>
-                            <p>Students Enrolled</p>
-                        </div>
-                        <div class="stat-box">
-                            <h3>500+</h3>
-                            <p>Expert Faculty</p>
-                        </div>
-                        <div class="stat-box">
-                            <h3>50+</h3>
-                            <p>Programs Offered</p>
-                        </div>
-                        <div class="stat-box">
-                            <h3>100+</h3>
-                            <p>Research Projects</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Mission & Vision Cards -->
-            <div class="mission-vision">
-                <div class="mission-card">
-                    <h3><i class="fas fa-bullseye"></i> Our Mission</h3>
-                    <p>
-                        To develop human capital through quality education, cutting-edge research, 
-                        and community engagement. We strive to create an environment that fosters 
-                        critical thinking, creativity, and ethical leadership.
-                    </p>
-                </div>
-                <div class="vision-card">
-                    <h3><i class="fas fa-eye"></i> Our Vision</h3>
-                    <p>
-                        To be recognized globally as a center of excellence in education and research, 
-                        producing graduates who are innovative, entrepreneurial, and committed to 
-                        making a positive impact on society.
-                    </p>
-                </div>
-            </div>
-            
-            <!-- Core Values -->
-            <div class="core-values">
-                <h3>Our Core Values</h3>
-                <div class="values-grid">
-                    <div class="value-item">
-                        <i class="fas fa-star"></i>
-                        <h4>Excellence</h4>
-                        <p>Striving for the highest standards in all endeavors</p>
-                    </div>
-                    <div class="value-item">
-                        <i class="fas fa-handshake"></i>
-                        <h4>Integrity</h4>
-                        <p>Upholding honesty and strong moral principles</p>
-                    </div>
-                    <div class="value-item">
-                        <i class="fas fa-lightbulb"></i>
-                        <h4>Innovation</h4>
-                        <p>Encouraging creativity and new ideas</p>
-                    </div>
-                    <div class="value-item">
-                        <i class="fas fa-users"></i>
-                        <h4>Collaboration</h4>
-                        <p>Working together towards common goals</p>
-                    </div>
-                    <div class="value-item">
-                        <i class="fas fa-heart"></i>
-                        <h4>Compassion</h4>
-                        <p>Caring for our community and society</p>
-                    </div>
-                    <div class="value-item">
-                        <i class="fas fa-leaf"></i>
-                        <h4>Sustainability</h4>
-                        <p>Building a better future for generations</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+  </header>
+
+  <main id="main">
+    <header class="page-title"><h1>A national university, built for the future</h1></header>
+
+    <section class="wrap split">
+      <h2>Vision</h2>
+      <p class="lead">Air University aspires to be among the leading national universities, excelling in teaching, learning, research, innovation and public service.</p>
     </section>
-    
-    <!-- Footer -->
-    <footer style="background: #2c3e50; color: white; padding: 40px 0; text-align: center;">
-        <div class="container">
-            <p>&copy; 2025 Air University. All rights reserved.</p>
-        </div>
-    </footer>
-    
-    <script src="../assets/js/main.js"></script>
+    <section class="wrap split">
+      <h2>Mission</h2>
+      <p class="lead">To provide quality education, foster research, and develop solutions that contribute to society and to national development.</p>
+    </section>
+
+    <section class="slab">
+      <div class="wrap split">
+        <h2>Values</h2>
+        <dl class="terms">
+          <div><dt>Excellence</dt><dd>Hold the work to a high standard.</dd></div>
+          <div><dt>Integrity</dt><dd>Be honest, in research and out of it.</dd></div>
+          <div><dt>Innovation</dt><dd>Give new ideas a fair try.</dd></div>
+          <div><dt>Collaboration</dt><dd>Work towards common goals.</dd></div>
+          <div><dt>Compassion</dt><dd>Care for the community around the campus.</dd></div>
+          <div><dt>Sustainability</dt><dd>Leave things better for the next generation.</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Air University</strong><br>PAF Complex, E-9, Islamabad</p>
+    <p><a href="tel:+92519262257">+92 51 9262257</a><br><a href="mailto:info@au.edu.pk">info@au.edu.pk</a></p>
+    <p>An unofficial student project, made to practise web design. Check every detail with the university.</p>
+  </footer>
 </body>
 </html>

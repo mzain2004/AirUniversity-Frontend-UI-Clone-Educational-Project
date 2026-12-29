@@ -1,230 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Air University for inquiries and information">
-    <title>Contact Us - Air University</title>
-    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="../assets/css/main.css">
-    <link rel="stylesheet" href="../assets/css/contact.css">
-    <link rel="stylesheet" href="../assets/css/home.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Address, phone, email and common questions. An unofficial student design project.">
+  <meta name="theme-color" content="#14234a">
+  <title>Contact | Air University</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/contact.js" defer></script>
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <input type="checkbox" id="check">
-    <nav class="navbar" style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(44, 62, 80, 0.95); padding: 20px 80px;">
-        <div class="logo">
-            <i class="fas fa-graduation-cap"></i>
-            <h2>AIR UNIVERSITY</h2>
-        </div>
-        <div class="menu">
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="admissions.html">Admissions</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html" class="active">Contact Us</a></li>
-            </ul>
-        </div>
-        <label for="check" class="menu-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
-        </label>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="unofficial">A student design project. For the real university, go to <a href="https://www.au.edu.pk/">au.edu.pk</a>.</p>
+  <header class="site-header">
+    <a class="logo" href="../index.html">Air University</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
     </nav>
-    
-    <!-- Contact Section -->
-    <section class="contact-section">
-        <div class="contact-container">
-            <div class="contact-wrapper">
-                <!-- Contact Information -->
-                <div class="contact-info">
-                    <h2>Get In Touch</h2>
-                    <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
-                    
-                    <div class="info-items">
-                        <div class="info-item">
-                            <div class="info-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="info-content">
-                                <h4>Address</h4>
-                                <p>PAF Complex E-9, Islamabad, Pakistan</p>
-                            </div>
-                        </div>
-                        
-                        <div class="info-item">
-                            <div class="info-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div class="info-content">
-                                <h4>Phone</h4>
-                                <p>+92-51-9262257-61</p>
-                            </div>
-                        </div>
-                        
-                        <div class="info-item">
-                            <div class="info-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="info-content">
-                                <h4>Email</h4>
-                                <p>info@au.edu.pk</p>
-                            </div>
-                        </div>
-                        
-                        <div class="info-item">
-                            <div class="info-icon">
-                                <i class="fas fa-clock"></i>
-                            </div>
-                            <div class="info-content">
-                                <h4>Working Hours</h4>
-                                <p>Mon - Fri: 8:00 AM - 4:00 PM</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="social-links-contact">
-                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                
-                <!-- Contact Form -->
-                <div class="contact-form-wrapper">
-                    <h2>Send us a Message</h2>
-                    <p>Fill out the form below and we'll get back to you soon!</p>
-                    
-                    <div class="success-message" id="successMessage">
-                        <i class="fas fa-check-circle"></i> Thank you! This is a demo site, so the message was checked but not sent.
-                    </div>
-                    
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="firstName">First Name *</label>
-                                <input type="text" id="firstName" name="firstName" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="lastName">Last Name *</label>
-                                <input type="text" id="lastName" name="lastName" required>
-                            </div>
-                        </div>
-                        
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="email">Email *</label>
-                                <input type="email" id="email" name="email" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="phone">Phone Number</label>
-                                <input type="tel" id="phone" name="phone">
-                            </div>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="subject">Subject *</label>
-                            <select id="subject" name="subject" required>
-                                <option value="">Select a subject</option>
-                                <option value="admissions">Admissions Inquiry</option>
-                                <option value="programs">Program Information</option>
-                                <option value="general">General Question</option>
-                                <option value="support">Technical Support</option>
-                                <option value="other">Other</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">Message *</label>
-                            <textarea id="message" name="message" required></textarea>
-                        </div>
-                        
-                        <div class="checkbox-group">
-                            <input type="checkbox" id="newsletter" name="newsletter">
-                            <label for="newsletter">Subscribe to our newsletter</label>
-                        </div>
-                        
-                        <button type="submit" class="submit-btn">
-                            <i class="fas fa-paper-plane"></i>
-                            Send Message
-                        </button>
-                    </form>
-                </div>
-            </div>
-            
-            <!-- Map Section -->
-            <div class="map-section">
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3318.4873758129395!2d73.05087931521048!3d33.71837998070441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbfd07891722f%3A0x6059515c3bdb02b6!2sAir%20University!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s"
-                    allowfullscreen="" 
-                    loading="lazy">
-                </iframe>
-            </div>
-            
-            <!-- FAQ Section -->
-            <div class="faq-section">
-                <h3>Frequently Asked Questions</h3>
-                
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>What are the admission requirements?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Admission requirements vary by program. Generally, you need to pass an entrance test, have the required academic qualifications, and submit all necessary documents.</p>
-                    </div>
-                </div>
-                
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>When does the admission process start?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Admissions typically open twice a year, in Spring (January) and Fall (August). Check our admissions portal for exact dates.</p>
-                    </div>
-                </div>
-                
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>Are scholarships available?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Yes, we offer merit-based and need-based scholarships. Visit our financial aid office or website for more information.</p>
-                    </div>
-                </div>
-                
-                <div class="faq-item">
-                    <div class="faq-question">
-                        <span>Can I visit the campus?</span>
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                    <div class="faq-answer">
-                        <p>Absolutely! We offer campus tours. Please contact us in advance to schedule your visit.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+  </header>
+
+  <main id="main">
+    <header class="page-title"><h1>Ask, call or visit</h1></header>
+    <section class="wrap contact">
+      <div>
+        <dl class="terms">
+          <div><dt>Address</dt><dd>PAF Complex, E-9, Islamabad<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Air+University+Islamabad">Open in Google Maps</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+92519262257">+92 51 9262257</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@au.edu.pk">info@au.edu.pk</a></dd></div>
+          <div><dt>Hours</dt><dd>Monday to Friday, 8 am to 4 pm</dd></div>
+        </dl>
+      </div>
+      <form id="contact-form" class="form">
+        <h2>Write a message</h2>
+        <p>This form is a demonstration. It checks what you write, but sends nothing.</p>
+        <label>Name <input name="name" autocomplete="name" required maxlength="100"></label>
+        <label>Email <input type="email" name="email" autocomplete="email" required></label>
+        <label>Phone (optional) <input type="tel" name="phone" autocomplete="tel" pattern="[0-9+\-\s\(\)]{7,20}" title="7 to 20 digits. Spaces, dashes and a plus sign are fine."></label>
+        <label>Subject
+          <select name="subject" required>
+            <option value="">Choose one</option>
+            <option>Admissions</option>
+            <option>Programs</option>
+            <option>Technical help</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>Message <textarea name="message" rows="5" required minlength="10" maxlength="1000"></textarea></label>
+        <button class="button">Check message</button>
+        <p id="form-result" role="status"></p>
+      </form>
     </section>
-    
-    <!-- Footer -->
-    <footer style="background: #2c3e50; color: white; padding: 40px 0; text-align: center;">
-        <div class="container">
-            <p>&copy; 2025 Air University. All rights reserved.</p>
+    <section class="slab">
+      <div class="wrap split">
+        <h2>Common questions</h2>
+        <div class="faq">
+        <details name="questions"><summary>What are the admission requirements?</summary><p>They depend on the program. Usually you need to pass the entrance test, have the right qualifications and hand in every document. See <a href="admissions.html">what you need</a>.</p></details>
+        <details name="questions"><summary>When can I apply?</summary><p>Admissions usually open twice a year, in January for spring and in August for fall. The admissions portal has the exact dates.</p></details>
+        <details name="questions"><summary>Are there scholarships?</summary><p>Yes, for merit and for need. Ask the financial aid office.</p></details>
+        <details name="questions"><summary>Can I visit the campus?</summary><p>Yes. Get in touch first, so that someone can show you around.</p></details>
         </div>
-    </footer>
-    
-    <script src="../assets/js/main.js"></script>
-    <script src="../assets/js/contact.js"></script>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Air University</strong><br>PAF Complex, E-9, Islamabad</p>
+    <p><a href="tel:+92519262257">+92 51 9262257</a><br><a href="mailto:info@au.edu.pk">info@au.edu.pk</a></p>
+    <p>An unofficial student project, made to practise web design. Check every detail with the university.</p>
+  </footer>
 </body>
 </html>

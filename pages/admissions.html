@@ -1,192 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Admission process and requirements at Air University">
-    <title>Admissions - Air University</title>
-    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="../assets/css/main.css">
-    <link rel="stylesheet" href="../assets/css/admissions.css">
-    <link rel="stylesheet" href="../assets/css/home.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The admission year from January to August, and what you need to apply. An unofficial student design project.">
+  <meta name="theme-color" content="#14234a">
+  <title>Admissions | Air University</title>
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/site.js" defer></script>
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <input type="checkbox" id="check">
-    <nav class="navbar" style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(44, 62, 80, 0.95); padding: 20px 80px;">
-        <div class="logo">
-            <i class="fas fa-graduation-cap"></i>
-            <h2>AIR UNIVERSITY</h2>
-        </div>
-        <div class="menu">
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="programs.html">Programs</a></li>
-                <li><a href="admissions.html" class="active">Admissions</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
-        </div>
-        <label for="check" class="menu-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
-        </label>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="unofficial">A student design project. For the real university, go to <a href="https://www.au.edu.pk/">au.edu.pk</a>.</p>
+  <header class="site-header">
+    <a class="logo" href="../index.html">Air University</a>
+    <button type="button" id="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="admissions.html" aria-current="page">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
     </nav>
-    
-    <!-- Admissions Section -->
-    <section class="admissions-section">
-        <div class="admissions-container">
-            <div class="admissions-header">
-                <h1>Admissions</h1>
-                <p>Begin your journey toward excellence. Join a community of scholars, innovators, and leaders.</p>
-            </div>
-            
-            <!-- Requirements Grid -->
-            <div class="requirements-grid">
-                <div class="requirement-card">
-                    <i class="fas fa-file-alt"></i>
-                    <h3>Academic Records</h3>
-                    <p>Submit your official transcripts and certificates from previous institutions.</p>
-                </div>
-                
-                <div class="requirement-card">
-                    <i class="fas fa-pencil-alt"></i>
-                    <h3>Entrance Test</h3>
-                    <p>Clear the university entrance examination with minimum required score.</p>
-                </div>
-                
-                <div class="requirement-card">
-                    <i class="fas fa-id-card"></i>
-                    <h3>Identification</h3>
-                    <p>Provide valid CNIC/B-Form and domicile certificate.</p>
-                </div>
-                
-                <div class="requirement-card">
-                    <i class="fas fa-images"></i>
-                    <h3>Photographs</h3>
-                    <p>Submit recent passport-size photographs as per specifications.</p>
-                </div>
-                
-                <div class="requirement-card">
-                    <i class="fas fa-dollar-sign"></i>
-                    <h3>Fee Submission</h3>
-                    <p>Pay the application fee through designated bank or online portal.</p>
-                </div>
-                
-                <div class="requirement-card">
-                    <i class="fas fa-calendar-check"></i>
-                    <h3>Interview</h3>
-                    <p>Attend personal interview for selected programs (if required).</p>
-                </div>
-            </div>
-            
-            <!-- Admission Timeline -->
-            <div class="admission-timeline">
-                <div class="timeline-line"></div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Application Submission</h3>
-                        <p class="date">January - February</p>
-                        <p>Submit your online application with all required documents. Ensure all information is accurate and complete.</p>
-                    </div>
-                    <div class="timeline-icon">
-                        <i class="fas fa-file-upload"></i>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Entrance Test</h3>
-                        <p class="date">March</p>
-                        <p>Take the university entrance examination. Test covers English, Mathematics, and subject-specific knowledge.</p>
-                    </div>
-                    <div class="timeline-icon">
-                        <i class="fas fa-edit"></i>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Results Announcement</h3>
-                        <p class="date">April</p>
-                        <p>Check your test results and merit list online. Successful candidates will receive notification via email.</p>
-                    </div>
-                    <div class="timeline-icon">
-                        <i class="fas fa-trophy"></i>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Document Verification</h3>
-                        <p class="date">May</p>
-                        <p>Submit original documents for verification. Bring all certificates and required paperwork.</p>
-                    </div>
-                    <div class="timeline-icon">
-                        <i class="fas fa-check-circle"></i>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Fee Payment & Enrollment</h3>
-                        <p class="date">June</p>
-                        <p>Pay tuition fees and complete enrollment process. Reserve your seat by the deadline.</p>
-                    </div>
-                    <div class="timeline-icon">
-                        <i class="fas fa-money-bill-wave"></i>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Orientation & Classes Begin</h3>
-                        <p class="date">August</p>
-                        <p>Attend orientation week and begin your academic journey. Welcome to Air University!</p>
-                    </div>
-                    <div class="timeline-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- CTA Section -->
-            <div class="admission-cta">
-                <h2>Ready to Apply?</h2>
-                <p>Take the first step towards your future. Submit your application today and join our community of excellence.</p>
-                <div class="cta-buttons-admission">
-                    <a href="https://portals.au.edu.pk/admissions/" class="cta-btn cta-btn-primary" target="_blank">
-                        <i class="fas fa-clipboard-list"></i>
-                        Apply Online
-                    </a>
-                    <a href="contact.html" class="cta-btn cta-btn-secondary">
-                        <i class="fas fa-question-circle"></i>
-                        Need Help?
-                    </a>
-                    <a href="#" class="cta-btn cta-btn-secondary">
-                        <i class="fas fa-download"></i>
-                        Download Prospectus
-                    </a>
-                </div>
-            </div>
-        </div>
+  </header>
+
+  <main id="main">
+    <header class="page-title"><h1>From application to first class in eight months</h1></header>
+    <section class="wrap">
+      <h2>The admission year</h2>
+      <ol class="calendar">
+          <li style="--from: 1; --months: 2"><time>January to February</time><h3>Apply online</h3><p>Fill in the form and attach your documents.</p></li>
+          <li style="--from: 3; --months: 1"><time>March</time><h3>Sit the entrance test</h3><p>English, mathematics and your subject.</p></li>
+          <li style="--from: 4; --months: 1"><time>April</time><h3>See your result</h3><p>The merit list goes online, and successful applicants get an email.</p></li>
+          <li style="--from: 5; --months: 1"><time>May</time><h3>Bring your documents</h3><p>The originals are checked in person.</p></li>
+          <li style="--from: 6; --months: 1"><time>June</time><h3>Pay and enrol</h3><p>Pay the tuition fee by the deadline to keep your seat.</p></li>
+          <li style="--from: 8; --months: 1"><time>August</time><h3>Start classes</h3><p>Orientation week comes first.</p></li>
+      </ol>
     </section>
-    
-    <!-- Footer -->
-    <footer style="background: #2c3e50; color: white; padding: 40px 0; text-align: center;">
-        <div class="container">
-            <p>&copy; 2025 Air University. All rights reserved.</p>
-        </div>
-    </footer>
-    
-    <script src="../assets/js/main.js"></script>
+
+    <section class="slab">
+      <div class="wrap split">
+        <h2>What you need</h2>
+        <dl class="terms">
+          <div><dt>Academic records</dt><dd>Official transcripts and certificates from your earlier schools.</dd></div>
+          <div><dt>Entrance test</dt><dd>A score at or above the minimum for your program.</dd></div>
+          <div><dt>Identification</dt><dd>A valid CNIC or B-Form, and your domicile certificate.</dd></div>
+          <div><dt>Photographs</dt><dd>Recent, passport size.</dd></div>
+          <div><dt>Application fee</dt><dd>Paid at the named bank or in the online portal.</dd></div>
+          <div><dt>Interview</dt><dd>For some programs only. You will be told if yours is one.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="wrap split">
+      <h2>Ready to apply?</h2>
+      <div>
+        <p class="lead">Applications are made on the university's own portal. Check the dates there first, because they change from year to year.</p>
+        <p class="actions">
+          <a class="button" href="https://portals.au.edu.pk/admissions/">Open the admissions portal</a>
+          <a class="button quiet" href="contact.html">Ask a question</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Air University</strong><br>PAF Complex, E-9, Islamabad</p>
+    <p><a href="tel:+92519262257">+92 51 9262257</a><br><a href="mailto:info@au.edu.pk">info@au.edu.pk</a></p>
+    <p>An unofficial student project, made to practise web design. Check every detail with the university.</p>
+  </footer>
 </body>
 </html>

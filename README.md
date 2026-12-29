@@ -1,137 +1,33 @@
-# Air University - Educational Website Clone
+# Air University website, a student redesign
 
-A modern, responsive educational website for Air University featuring improved UI/UX, enhanced functionality, and comprehensive features.
+A six-page site for Air University in Islamabad, made to practise web design. Plain HTML, CSS and JavaScript, with nothing to build. It is not the university's website: that is [au.edu.pk](https://www.au.edu.pk/).
 
-## 🌟 Features
+Open `index.html` in a browser, or serve the folder:
 
-### Core Features
-- **Responsive Design**: Fully responsive across all devices (mobile, tablet, desktop)
-- **Modern UI/UX**: Clean, professional design with smooth animations
-- **Interactive Navigation**: Sticky navbar with smooth scrolling
-- **Dynamic Content**: Interactive program filters and search functionality
-- **Contact Form**: Fully functional contact form with validation
-- **Photo Gallery**: Beautiful lightbox gallery with filtering options
-- **Admissions Timeline**: Visual timeline for the admission process
-
-### Pages
-1. **Home** - Hero section with statistics and key features
-2. **About Us** - University vision, mission, and core values
-3. **Programs** - Comprehensive program listings with search and filter
-4. **Admissions** - Complete admission process and requirements
-5. **Gallery** - Photo gallery with lightbox and category filters
-6. **Contact** - Contact form with map integration and FAQ section
-
-## 📁 Project Structure
-
-```
-AirUniversity-Frontend-UI-Clone/
-│
-├── index.html                  # Home page
-│
-├── pages/                      # All other pages
-│   ├── about.html
-│   ├── programs.html
-│   ├── admissions.html
-│   ├── gallery.html
-│   └── contact.html
-│
-├── assets/                     # All static assets
-│   ├── css/                    # Stylesheets
-│   │   ├── main.css           # Global styles & utilities
-│   │   ├── home.css           # Home page styles
-│   │   ├── about.css          # About page styles
-│   │   ├── programs.css       # Programs page styles
-│   │   ├── admissions.css     # Admissions page styles
-│   │   ├── gallery.css        # Gallery page styles
-│   │   └── contact.css        # Contact page styles
-│   │
-│   ├── js/                     # JavaScript files
-│   │   ├── main.js            # Core functionality
-│   │   ├── programs.js        # Programs page scripts
-│   │   ├── contact.js         # Contact form scripts
-│   │   └── gallery.js         # Gallery & lightbox scripts
-│   │
-│   └── images/                 # Image assets
-│       └── (place your images here)
-│
-└── docs/                       # Documentation
+```bash
+python3 -m http.server 8000
 ```
 
-## 🚀 Getting Started
+## Pages
 
-### Prerequisites
-- A modern web browser (Chrome, Firefox, Safari, Edge)
-- A text editor (VS Code, Sublime Text, Atom)
-- Basic knowledge of HTML, CSS, and JavaScript
+| Page | What is on it |
+| --- | --- |
+| `index.html` | Faculties, rankings and campus life |
+| `pages/about.html` | Vision, mission and values |
+| `pages/programs.html` | Eight degrees, with a filter and a search |
+| `pages/admissions.html` | The admission year as a calendar, and what to bring |
+| `pages/gallery.html` | Pictures by theme, with a viewer |
+| `pages/contact.html` | Contact details, a demo form and common questions |
 
-### Installation
+## Where things are
 
-1. **Clone or Download the Repository**
-   ```bash
-   git clone https://github.com/mzain-2004/Air-universty-clone.git
-   cd Air-universty-clone
-   ```
+- `assets/css/site.css` has every style. Colours are at the top.
+- `assets/js/site.js` runs the menu. `programs.js`, `gallery.js` and `contact.js` each serve one page.
+- `assets/img/` has the campus photograph in two sizes. The other gallery pictures come from Unsplash.
+- `assets/fonts/` has Schibsted Grotesk, under the SIL Open Font License.
 
-2. **Open in Browser**
-   - Simply open `index.html` in your web browser
-   - Or use a local development server
+Every page works without JavaScript, except for the filters, the picture viewer and the phone menu.
 
-3. **Add Your Images**
-   - Place your images in the `assets/images/` folder
-   - Update image paths in HTML files accordingly
+## License
 
-## 🎨 Customization
-
-### Colors
-The project uses CSS variables for easy customization. Edit `assets/css/main.css`:
-
-```css
-:root {
-    --primary-color: #2c3e50;
-    --secondary-color: #2980b9;
-    --accent-color: #3498db;
-}
-```
-
-## ✨ New Features Added
-
-1. **Enhanced Navigation** - Sticky navbar with mobile menu
-2. **Improved Home Page** - Animated hero section with statistics
-3. **Programs Page** - Search and filter functionality
-4. **Gallery Page** - Lightbox image viewer with categories
-5. **Contact Page** - Form validation with FAQ accordion
-6. **Admissions Page** - Visual timeline and requirements
-7. **JavaScript Enhancements** - Smooth animations and interactions
-
-## 🛠️ Technologies Used
-
-- **HTML5**: Semantic markup
-- **CSS3**: Modern styling with Flexbox & Grid
-- **JavaScript (ES6+)**: Interactive functionality
-- **Font Awesome 6.5.1**: Icon library
-
-## 📱 Responsive Breakpoints
-
-- **Mobile**: < 480px
-- **Tablet**: 481px - 768px
-- **Desktop**: 769px - 1024px
-- **Large Desktop**: > 1024px
-
-## 🌐 Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
-## 📞 Support
-
-For support, email info@au.edu.pk or open an issue in the repository.
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
-
-**Made with ❤️ for Air University**
+[MIT](LICENSE)
